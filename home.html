@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fundamental Kinetics – Physiotherapy &amp; Wellness</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+    <!-- Font Awesome 6 (free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header" id="siteHeader">
+        <div class="container">
+            <a href="#" class="logo" onclick="showPage('home')">
+                <div class="logo-icon">H&W</div>
+                <span>Health</span> & Wellness Center
+            </a>
+
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="./home.html" class="active" data-page="home">Home</a></li>
+                <li><a href="./about.html" data-page="about">About</a></li>
+                <li><a href="./physiotherapy.html" data-page="physio">Physiotherapy</a></li>
+                <li><a href="./kinetics.html" data-page="kinetics">Kinetics</a></li>
+                <li><a href="./psychology.html" data-page="psychology">Psychology</a></li>
+                <li><a href="./pilates.html" data-page="pilates">Pilates</a></li>
+                <li><a href="./cottages.html" data-page="cottages">Cottages</a></li>
+                <li><a href="./contact.html" data-page="contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- ===== HOME ===== -->
+    <section class="page-section active" id="page-home">
+        <div class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <i class="fas fa-heart-pulse"></i>
+                        Since 2015 · Physiotherapy &amp; Wellness
+                    </div>
+                    <h1>Move better.<br /><span>Live fully.</span></h1>
+                    <p>
+                        We are a multi‑disciplinary practice offering physiotherapy,
+                        children's motor development, psychology, pilates, and more —
+                        all under one roof.
+                    </p>
+                    <div class="btn-group">
+                        <a href="./about.html" class="btn btn-primary" onclick="showPage('about')">
+                            <i class="fas fa-users"></i> Meet our team
+                        </a>
+                        <a href="./contact.html" class="btn btn-outline" onclick="showPage('contact')">
+                            <i class="fas fa-phone"></i> Get in touch
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="logo-display">
+                        <div class="big-icon"><i class="fas fa-bolt"></i></div>
+                        <h2>H&W</h2>
+                        <p>Health & Wellness</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container services-overview-section">
+            <div class="services-overview">
+                <article class="service-overview-card service-overview-card--blue">
+                    <img src="assets/images/Physiotherapist image.jpeg" alt="Physiotherapy treatment session" class="service-overview-card__image" />
+                    <div class="service-overview-card__content">
+                        <div class="service-overview-card__icon"><i class="fas fa-user-md"></i></div>
+                        <h4>Physiotherapy</h4>
+                        <p>Expert rehabilitation and pain care for recovery, mobility, and performance.</p>
+                        <a href="./physiotherapy.html">Explore physiotherapy</a>
+                    </div>
+                </article>
+
+                <article class="service-overview-card service-overview-card--green service-overview-card--alt">
+                    <img src="assets/images/kinetics.png" alt="Kinderkinetics activity" class="service-overview-card__image" />
+                    <div class="service-overview-card__content">
+                        <div class="service-overview-card__icon"><i class="fas fa-child"></i></div>
+                        <h4>Kinderkinetics</h4>
+                        <p>Gross motor development and movement confidence for children and teens.</p>
+                        <a href="./kinetics.html">Discover kinetics</a>
+                    </div>
+                </article>
+
+                <article class="service-overview-card service-overview-card--purple">
+                    <img src="assets/images/clinicalpsychologist.png" alt="Psychology support and counselling" class="service-overview-card__image" />
+                    <div class="service-overview-card__content">
+                        <div class="service-overview-card__icon"><i class="fas fa-brain"></i></div>
+                        <h4>Psychology</h4>
+                        <p>Clinical support for emotional wellbeing, growth, and family balance.</p>
+                        <a href="./psychology.html">Visit psychology</a>
+                    </div>
+                </article>
+
+                <article class="service-overview-card service-overview-card--teal service-overview-card--alt">
+                    <img src="assets/images/pilates.png" alt="Pilates class in motion" class="service-overview-card__image" />
+                    <div class="service-overview-card__content">
+                        <div class="service-overview-card__icon"><i class="fas fa-spa"></i></div>
+                        <h4>Pilates</h4>
+                        <p>Awareness, balance, and breath-focused movement for every body.</p>
+                        <a href="./pilates.html">Explore pilates</a>
+                    </div>
+                </article>
+
+                <article class="service-overview-card service-overview-card--warm">
+                    <img src="assets/images/cottage.png" alt="Cottage accommodation in Harrismith" class="service-overview-card__image" />
+                    <div class="service-overview-card__content">
+                        <div class="service-overview-card__icon"><i class="fas fa-house-chimney"></i></div>
+                        <h4>Cottages</h4>
+                        <p>Comfortable self-catering stays in a peaceful country setting.</p>
+                        <a href="./cottages.html">Book a cottage</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- ===== PHYSIOTHERAPY ===== -->
+    <section class="page-section" id="page-physio">
+        <div class="container">
+            <div class="service-hero theme-blue" style="background:var(--primary-lighter);">
+                <div class="container" style="padding:0;">
+                    <span class="service-badge"><i class="fas fa-heart-pulse"></i> Main Service</span>
+                    <h2>Physiotherapy</h2>
+                    <p>Evidence‑based rehabilitation, pain management, and movement optimisation for every stage of life.</p>
+                </div>
+            </div>
+
+            <div class="service-content">
+                <div class="main-text">
+                    <p>Our physiotherapy team works with you to restore function, reduce pain, and improve quality of life. Whether you're recovering from injury, managing a chronic condition, or aiming to enhance athletic performance, we create a personalised plan that fits your goals.</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Orthopaedic &amp; sports rehabilitation</li>
+                        <li><i class="fas fa-check-circle"></i> Manual therapy &amp; joint mobilisation</li>
+                        <li><i class="fas fa-check-circle"></i> Neurological rehabilitation</li>
+                        <li><i class="fas fa-check-circle"></i> Paediatric physiotherapy</li>
+                        <li><i class="fas fa-check-circle"></i> Post‑surgical recovery</li>
+                        <li><i class="fas fa-check-circle"></i> Chronic pain management</li>
+                    </ul>
+                    <p style="margin-top:12px;"><strong>Our physiotherapists:</strong> Yolande Zietsman, Pietre Zietsman, Dr. Susan van der Merwe, and Dr. Johann Pretorius.</p>
+                </div>
+                <div class="service-sidebar">
+                    <h4><i class="fas fa-clock" style="color:var(--primary);"></i> Practice Hours</h4>
+                    <div class="contact-item"><span>Mon – Fri</span> <span style="margin-left:auto;font-weight:500;">08:00 – 17:00</span></div>
+                    <div class="contact-item"><span>Saturday</span> <span style="margin-left:auto;font-weight:500;">09:00 – 13:00</span></div>
+                    <div class="contact-item"><span>Sunday</span> <span style="margin-left:auto;font-weight:500;">Closed</span></div>
+                    <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--gray-100);">
+                        <p style="font-size:0.9rem;font-weight:600;">📞 <a href="tel:0839873273" style="color:var(--primary);">083 987 3273</a></p>
+                        <p style="font-size:0.85rem;color:var(--gray-600);">Emergencies: please call ahead.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== KINETICS ===== -->
+    <section class="page-section" id="page-kinetics">
+        <div class="container">
+            <div class="service-hero theme-green" style="background:#d8edd9;">
+                <div class="container" style="padding:0;">
+                    <span class="service-badge"><i class="fas fa-child"></i> Kinderkinetics</span>
+                    <h2>Fundamental Kinetics</h2>
+                    <p>Specialised gross motor development for children and adolescents — building a strong foundation for life.</p>
+                </div>
+            </div>
+
+            <div class="service-content">
+                <div class="main-text">
+                    <p>Led by Lane Filmalter, our Kinderkinetics programme focuses on the development of large and small motor skills. We work with children from early childhood through adolescence, using play‑based, structured activities to enhance coordination, balance, strength, and confidence.</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Gross &amp; fine motor development</li>
+                        <li><i class="fas fa-check-circle"></i> Balance &amp; coordination training</li>
+                        <li><i class="fas fa-check-circle"></i> Sports readiness &amp; fitness</li>
+                        <li><i class="fas fa-check-circle"></i> Sensory integration support</li>
+                        <li><i class="fas fa-check-circle"></i> Individual &amp; group sessions</li>
+                    </ul>
+                    <div style="margin-top:16px;background:var(--gray-50);padding:16px 20px;border-radius:12px;border-left:4px solid #2d6a4f;">
+                        <p style="font-weight:600;font-size:0.95rem;">👧 Lane Filmalter</p>
+                        <p style="font-size:0.9rem;color:var(--gray-600);">078 818 5333 · fundamentalkinetics@gmail.com</p>
+                    </div>
+                </div>
+                <div class="service-sidebar" style="border-top:4px solid #2d6a4f;">
+                    <h4><i class="fas fa-calendar-alt" style="color:#2d6a4f;"></i> Session Info</h4>
+                    <div class="contact-item"><span>Duration</span> <span style="margin-left:auto;font-weight:500;">45 – 60 min</span></div>
+                    <div class="contact-item"><span>Ages</span> <span style="margin-left:auto;font-weight:500;">2 – 18 years</span></div>
+                    <div class="contact-item"><span>Location</span> <span style="margin-left:auto;font-weight:500;">On‑site</span></div>
+                    <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--gray-100);">
+                        <p style="font-size:0.85rem;color:var(--gray-600);"><i class="fas fa-tag" style="color:#2d6a4f;"></i> Tag: 2022/12/15</p>
+                        <p style="font-size:0.85rem;color:var(--gray-600);">Matriarchale Veränderungen · Balans · Kreativität · Sportfitness</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PSYCHOLOGY ===== -->
+    <section class="page-section" id="page-psychology">
+        <div class="container">
+            <div class="service-hero theme-purple" style="background:#e8dff5;">
+                <div class="container" style="padding:0;">
+                    <span class="service-badge"><i class="fas fa-brain"></i> Clinical Psychology</span>
+                    <h2>Psychology &amp; Wellness</h2>
+                    <p>Compassionate, evidence‑based psychological support for children, adolescents, and adults.</p>
+                </div>
+            </div>
+
+            <div class="service-content">
+                <div class="main-text">
+                    <p>Dr. Michelle Veitch provides a safe, confidential space for clients to explore their mental health and emotional well‑being. With a special interest in child and adolescent therapy, Michelle works with individuals and families to navigate life's challenges.</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Child &amp; adolescent therapy</li>
+                        <li><i class="fas fa-check-circle"></i> Anxiety &amp; depression support</li>
+                        <li><i class="fas fa-check-circle"></i> Trauma &amp; grief counselling</li>
+                        <li><i class="fas fa-check-circle"></i> Family &amp; relationship therapy</li>
+                        <li><i class="fas fa-check-circle"></i> School &amp; behavioural concerns</li>
+                    </ul>
+                    <div style="margin-top:16px;background:var(--gray-50);padding:16px 20px;border-radius:12px;border-left:4px solid #5b3b8c;">
+                        <p style="font-weight:600;font-size:0.95rem;">🧠 Dr. Michelle Veitch</p>
+                        <p style="font-size:0.9rem;color:var(--gray-600);">083 987 3273</p>
+                    </div>
+                </div>
+                <div class="service-sidebar" style="border-top:4px solid #5b3b8c;">
+                    <h4><i class="fas fa-clock" style="color:#5b3b8c;"></i> Sessions</h4>
+                    <div class="contact-item"><span>Consultation</span> <span style="margin-left:auto;font-weight:500;">50 min</span></div>
+                    <div class="contact-item"><span>Age range</span> <span style="margin-left:auto;font-weight:500;">All ages</span></div>
+                    <div class="contact-item"><span>Referral</span> <span style="margin-left:auto;font-weight:500;">Self or GP</span></div>
+                    <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--gray-100);">
+                        <p style="font-size:0.85rem;color:var(--gray-600);"><i class="fas fa-shield-alt" style="color:#5b3b8c;"></i> Confidential &amp; inclusive</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PILATES ===== -->
+    <section class="page-section" id="page-pilates">
+        <div class="container">
+            <div class="service-hero theme-teal" style="background:#d4f0f0;">
+                <div class="container" style="padding:0;">
+                    <span class="service-badge"><i class="fas fa-spa"></i> Pilates</span>
+                    <h2>Pilates with Colene</h2>
+                    <p>Awareness · Balance · Breath — BASI Pilates for every body.</p>
+                </div>
+            </div>
+
+            <div class="pilates-grid">
+                <div class="pilates-info">
+                    <h3>Movement that <span style="color:var(--theme-primary, #1a7a7a);">transforms</span></h3>
+                    <p>Colene Valks brings a wealth of experience to her BASI Pilates classes. Whether you're new to Pilates or an experienced practitioner, you'll find a supportive environment that challenges and inspires.</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Mat Pilates</li>
+                        <li><i class="fas fa-check-circle"></i> Reformer sessions</li>
+                        <li><i class="fas fa-check-circle"></i> Small group &amp; 1:1</li>
+                        <li><i class="fas fa-check-circle"></i> All levels welcome</li>
+                        <li><i class="fas fa-check-circle"></i> Focus on alignment</li>
+                        <li><i class="fas fa-check-circle"></i> Breath &amp; flow</li>
+                    </ul>
+                    <div style="background:var(--gray-50);padding:16px 20px;border-radius:12px;border-left:4px solid #1a7a7a;margin-top:12px;">
+                        <p style="font-weight:600;font-size:0.95rem;">🧘 Colene Valks</p>
+                        <p style="font-size:0.9rem;color:var(--gray-600);">082 879 7979 · colenevalks@gmail.com</p>
+                    </div>
+                </div>
+                <div class="pilates-basi">
+                    <div class="basi-logo">
+                        BASI
+                        <small>PILATES</small>
+                    </div>
+                    <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;">
+                        <span style="background:white;padding:6px 14px;border-radius:40px;font-size:0.75rem;font-weight:600;">Concentrate</span>
+                        <span style="background:white;padding:6px 14px;border-radius:40px;font-size:0.75rem;font-weight:600;">Centre</span>
+                        <span style="background:white;padding:6px 14px;border-radius:40px;font-size:0.75rem;font-weight:600;">Control</span>
+                        <span style="background:white;padding:6px 14px;border-radius:40px;font-size:0.75rem;font-weight:600;">Efficiency</span>
+                        <span style="background:white;padding:6px 14px;border-radius:40px;font-size:0.75rem;font-weight:600;">Flow</span>
+                        <span style="background:white;padding:6px 14px;border-radius:40px;font-size:0.75rem;font-weight:600;">Precision</span>
+                        <span style="background:white;padding:6px 14px;border-radius:40px;font-size:0.75rem;font-weight:600;">Harmony</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== COTTAGES ===== -->
+    <section class="page-section" id="page-cottages">
+        <div class="container">
+            <div class="service-hero theme-warm" style="background:#f5e4d4;">
+                <div class="container" style="padding:0;">
+                    <span class="service-badge"><i class="fas fa-house-chimney"></i> Accommodation</span>
+                    <h2>Country Cottages</h2>
+                    <p>Self‑catering accommodation in the heart of Harrismith — your peaceful retreat.</p>
+                </div>
+            </div>
+
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;">
+                <div>
+                    <p style="font-size:1.05rem;color:var(--gray-800);">Country Cottages offers comfortable, self‑catering stays in Harrismith. Perfect for families, travellers, or anyone needing a quiet escape. Each cottage is fully equipped and set in a tranquil environment.</p>
+                    <ul style="list-style:none;padding:0;margin:20px 0;display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+                        <li style="display:flex;align-items:center;gap:8px;"><i class="fas fa-check" style="color:#b86b3a;"></i> Self‑catering</li>
+                        <li style="display:flex;align-items:center;gap:8px;"><i class="fas fa-check" style="color:#b86b3a;"></i> Fully equipped</li>
+                        <li style="display:flex;align-items:center;gap:8px;"><i class="fas fa-check" style="color:#b86b3a;"></i> Quiet &amp; peaceful</li>
+                        <li style="display:flex;align-items:center;gap:8px;"><i class="fas fa-check" style="color:#b86b3a;"></i> Family friendly</li>
+                    </ul>
+                    <div style="background:var(--gray-50);padding:16px 20px;border-radius:12px;border-left:4px solid #b86b3a;">
+                        <p style="font-weight:600;"><i class="fas fa-phone" style="color:#b86b3a;"></i> Book now</p>
+                        <p style="font-size:0.95rem;">082 404 1690 · 076 485 5158</p>
+                    </div>
+                </div>
+                <div style="background:#f5e4d4;border-radius:var(--radius);padding:32px 24px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:220px;">
+                    <i class="fas fa-tree" style="font-size:4rem;color:#b86b3a;opacity:0.5;"></i>
+                    <h3 style="font-weight:700;color:var(--primary-dark);margin-top:12px;">Country Cottages</h3>
+                    <p style="color:var(--gray-600);">Harrismith · Self‑catering</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div>
+                <div class="footer-logo">Fundamental <span>Kinetics</span></div>
+                <p style="margin-top:8px;max-width:320px;">Multi‑disciplinary health &amp; wellness practice offering physiotherapy, kinderkinetics, psychology, pilates, and accommodation in Harrismith.</p>
+                <p style="margin-top:4px;"><i class="fas fa-phone" style="margin-right:6px;"></i> 078 818 5333</p>
+                <p><i class="fas fa-envelope" style="margin-right:6px;"></i> fundamentalkinetics@gmail.com</p>
+            </div>
+            <div>
+                <h5>Quick links</h5>
+                <a href="#" onclick="showPage('about')">About us</a><br />
+                <a href="#" onclick="showPage('physio')">Physiotherapy</a><br />
+                <a href="#" onclick="showPage('kinetics')">Kinderkinetics</a><br />
+                <a href="#" onclick="showPage('pilates')">Pilates</a><br />
+                <a href="#" onclick="showPage('contact')">Contact</a>
+            </div>
+            <div>
+                <h5>Practice</h5>
+                <p>Lane Filmalter<br />12345 Lane, Street<br />City, State, ZIP 12345</p>
+                <p style="margin-top:6px;font-size:0.8rem;">© 2026 Fundamental Kinetics</p>
+            </div>
+            <div class="footer-bottom">
+                <span>Built with care · All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+</body>
+<script src="script.js"></script>
+</html>
